@@ -1,528 +1,13 @@
 {
-  "generated": "2026-10-02T16:04:41.633745Z",
-  "count": 120,
+  "generated": "2026-10-09T16:03:12.611753Z",
+  "count": 122,
   "spotify_profile_loaded": true,
   "events": [
     {
-      "date": "October 02, 2026",
-      "artist": "Meltt",
+      "date": "October 09, 2026",
+      "artist": "54-40 \u2022 Jets Overhead",
       "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43145391",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 02, 2026",
-      "artist": "Failure \u2022 quannnic",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43171541",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 02, 2026",
-      "artist": "Starjunk 95",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43353398",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 03, 2026",
-      "artist": "Slow Magic",
-      "venue": "Fox Cabaret",
-      "link": "https://www.songkick.com/concerts/43156526",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 03, 2026",
-      "artist": "Default \u2022 Wide Mouth Mason",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43262028",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 03, 2026",
-      "artist": "Emei",
-      "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43181957",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 03, 2026",
-      "artist": "Arrows In Action",
-      "venue": "Biltmore Cabaret",
-      "link": "https://www.songkick.com/concerts/43211294",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 03, 2026",
-      "artist": "Ethan Regan \u2022 harf.",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43251675",
-      "source": "Songkick",
-      "interest_score": 38,
-      "matched_artists": [
-        "Ethan Regan"
-      ],
-      "interest_reason": "Related to your Spotify history via Richy Mitch & The Coal Miners",
-      "score_breakdown": [
-        {
-          "type": "related_artist",
-          "points": 37.82,
-          "artist": "Ethan Regan",
-          "seed_artist": "Richy Mitch & The Coal Miners",
-          "rank": 11,
-          "detail": "Ethan Regan is similar to Richy Mitch & The Coal Miners (rank 11 on cached similar-artists list)"
-        }
-      ]
-    },
-    {
-      "date": "October 04, 2026",
-      "artist": "Beth Orton \u2022 Kenny Stahl",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43237330",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 04, 2026",
-      "artist": "The Rasmus, Saint Agnes, \u2022 Death Valley Dreams",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43311532",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 05, 2026",
-      "artist": "Twin Temple",
-      "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43337863",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 06, 2026",
-      "artist": "Cradle of Filth, Moonspell, \u2022 Worm",
-      "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43347959",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 06, 2026",
-      "artist": "Nekrogoblikon \u2022 Rivers of Nihil",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43289465",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 07, 2026",
-      "artist": "Hammerfall",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43018464",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 07, 2026",
-      "artist": "Silly Goose",
-      "venue": "Fox Cabaret",
-      "link": "https://www.songkick.com/concerts/43251671",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "MICO",
-      "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43240164",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Atmosphere",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43425890",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Finger Eleven",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43417289",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Romare",
-      "venue": "Fox Cabaret",
-      "link": "https://www.songkick.com/concerts/43426439",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Northlane",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43438922",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Valley \u2022 HITS",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43423260",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Bad Suns",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43419622",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Blondshell",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43441017",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "C\u0153ur de pirate",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43430748",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "November 07, 2026",
-      "artist": "Syd",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43417247",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Night Lovell",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43438674",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Eluveitie",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43419931",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "The Warning",
-      "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43414491",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 26, 2026",
-      "artist": "Medium Build",
-      "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43435920",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 25, 2026",
-      "artist": "Bedouine",
-      "venue": "Biltmore Cabaret",
-      "link": "https://www.songkick.com/concerts/43434411",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "The Mavericks",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43441040",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "November 07, 2026",
-      "artist": "Jake Xerxes Fussell \u2022 Dougie Poole",
-      "venue": "Biltmore Cabaret",
-      "link": "https://www.songkick.com/concerts/43423030",
-      "source": "Songkick",
-      "interest_score": 61,
-      "matched_artists": [
-        "Jake Xerxes Fussell"
-      ],
-      "interest_reason": "Matches your Spotify history: Jake Xerxes Fussell",
-      "score_breakdown": [
-        {
-          "type": "direct_history_match",
-          "points": 60.93,
-          "artist": "Jake Xerxes Fussell",
-          "detail": "Direct match from your Spotify history (Jake Xerxes Fussell)"
-        }
-      ]
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Jann Arden",
-      "venue": "Orpheum Theatre",
-      "link": "https://www.songkick.com/concerts/43398159",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "3 Inches of Blood \u2022 Unleash The Archers",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43414475",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Thao",
-      "venue": "Fox Cabaret",
-      "link": "https://www.songkick.com/concerts/43428699",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Ana Popovic",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43421798",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Jesse Roper",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43414467",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Kim Mitchell",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43419586",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "November 13, 2026",
-      "artist": "Michael Bernard Fitzgerald",
-      "venue": "Fox Cabaret",
-      "link": "https://www.songkick.com/concerts/43417351",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Art d'Ecco",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43419930",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Supersonic",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43428694",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "November 06, 2026",
-      "artist": "Janky Bungag",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43416580",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Concrete Vehicles",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43400312",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Kontravoid \u2022 buzz kull",
-      "venue": "Biltmore Cabaret",
-      "link": "https://www.songkick.com/concerts/43313614",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "Spike Hellis",
-      "venue": "Biltmore Cabaret",
-      "link": "https://www.songkick.com/concerts/43176614",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "October 08, 2026",
-      "artist": "By Divine Right",
-      "venue": "Green Auto",
-      "link": "https://www.songkick.com/concerts/43430640",
+      "link": "https://www.songkick.com/concerts/43237434",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -542,9 +27,9 @@
     },
     {
       "date": "October 09, 2026",
-      "artist": "54-40 \u2022 Jets Overhead",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43237434",
+      "artist": "The Inspector Cluzo",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43150988",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -552,7 +37,7 @@
       "score_breakdown": []
     },
     {
-      "date": "October 09, 2026",
+      "date": "October 16, 2026",
       "artist": "water margin (CAN), Paint Drying, \u2022 Smashed Glass",
       "venue": "Green Auto",
       "link": "https://www.songkick.com/concerts/43434986",
@@ -625,6 +110,17 @@
           "detail": "Fruit Bats is similar to Cotton Jones (rank 3 on cached similar-artists list)"
         }
       ]
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Jackie Evans",
+      "venue": "Biltmore Cabaret",
+      "link": "https://www.songkick.com/concerts/43450963",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
     },
     {
       "date": "October 13, 2026",
@@ -705,6 +201,314 @@
     },
     {
       "date": "October 16, 2026",
+      "artist": "Vacations",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43451266",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Talib Kweli",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43444347",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Atmosphere",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43425890",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "The Airborne Toxic Event",
+      "venue": "Vogue Theatre",
+      "link": "https://www.songkick.com/concerts/43451370",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Night Lovell",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43438674",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Northlane",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43438922",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Romare",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43426439",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Blondshell",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43441017",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Felix Cartal",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43447123",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Valley \u2022 HITS",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43423260",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "C\u0153ur de pirate",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43430748",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Thao & The Get Down Stay Down",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43451343",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 26, 2026",
+      "artist": "Medium Build",
+      "venue": "Vogue Theatre",
+      "link": "https://www.songkick.com/concerts/43435920",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "From Ashes to New",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43451457",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 25, 2026",
+      "artist": "Bedouine",
+      "venue": "Biltmore Cabaret",
+      "link": "https://www.songkick.com/concerts/43434411",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 20, 2026",
+      "artist": "Epik High",
+      "venue": "Orpheum Theatre",
+      "link": "https://www.songkick.com/concerts/43451043",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "The Mavericks",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43441040",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 04, 2026",
+      "artist": "Cardinal Bloom",
+      "venue": "Biltmore Cabaret",
+      "link": "https://www.songkick.com/concerts/43451095",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "The Meteors",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43447598",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Thao",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43428699",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Tom Papa",
+      "venue": "Vogue Theatre",
+      "link": "https://www.songkick.com/concerts/43453026",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 10, 2026",
+      "artist": "Bad Waitress",
+      "venue": "The Cobalt",
+      "link": "https://www.songkick.com/concerts/43444361",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Tara Clerkin Trio",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43443604",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Pierre Kwenders",
+      "venue": "Biltmore Cabaret",
+      "link": "https://www.songkick.com/concerts/43440159",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Choir! Choir! Choir!",
+      "venue": "Vogue Theatre",
+      "link": "https://www.songkick.com/concerts/43451279",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Aubory Bugg",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43426440",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Father of Peace",
+      "venue": "Biltmore Cabaret",
+      "link": "https://www.songkick.com/concerts/43447946",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Supersonic",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43428694",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
       "artist": "Tinlicker",
       "venue": "Vogue Theatre",
       "link": "https://www.songkick.com/concerts/43167475",
@@ -727,9 +531,31 @@
     },
     {
       "date": "October 16, 2026",
+      "artist": "Shiloh Lindsey",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43191083",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
       "artist": "Sara Carbone",
       "venue": "Red Gate",
       "link": "https://www.songkick.com/concerts/43426077",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "October 16, 2026",
+      "artist": "Infidels",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43450978",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -782,7 +608,7 @@
     },
     {
       "date": "October 19, 2026",
-      "artist": "Owen Riegling \u2022 Dalton Davis",
+      "artist": "Owen Riegling, Dalton Davis, \u2022 Sully Burrows",
       "venue": "Commodore Ballroom",
       "link": "https://www.songkick.com/concerts/43145245",
       "source": "Songkick",
@@ -1063,17 +889,6 @@
       "score_breakdown": []
     },
     {
-      "date": "October 30, 2026",
-      "artist": "Zoe Twist",
-      "venue": "Fox Cabaret",
-      "link": "https://www.songkick.com/concerts/43396501",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
       "date": "October 31, 2026",
       "artist": "Sabbat",
       "venue": "Rickshaw Theatre",
@@ -1086,9 +901,9 @@
     },
     {
       "date": "October 31, 2026",
-      "artist": "Morgan Griffiths",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43385363",
+      "artist": "Pain of Truth",
+      "venue": "The Cobalt",
+      "link": "https://www.songkick.com/concerts/43451082",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -1218,9 +1033,20 @@
     },
     {
       "date": "November 06, 2026",
-      "artist": "quest master",
-      "venue": "The Cobalt",
-      "link": "https://www.songkick.com/concerts/43311569",
+      "artist": "Janky Bungag",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43416580",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 07, 2026",
+      "artist": "Syd",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43417247",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -1232,6 +1058,37 @@
       "artist": "Aterciopelados",
       "venue": "Vogue Theatre",
       "link": "https://www.songkick.com/concerts/43354402",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 07, 2026",
+      "artist": "Jake Xerxes Fussell \u2022 Dougie Poole",
+      "venue": "Biltmore Cabaret",
+      "link": "https://www.songkick.com/concerts/43423030",
+      "source": "Songkick",
+      "interest_score": 61,
+      "matched_artists": [
+        "Jake Xerxes Fussell"
+      ],
+      "interest_reason": "Matches your Spotify history: Jake Xerxes Fussell",
+      "score_breakdown": [
+        {
+          "type": "direct_history_match",
+          "points": 60.93,
+          "artist": "Jake Xerxes Fussell",
+          "detail": "Direct match from your Spotify history (Jake Xerxes Fussell)"
+        }
+      ]
+    },
+    {
+      "date": "November 07, 2026",
+      "artist": "Sara Carbone",
+      "venue": "Green Auto",
+      "link": "https://www.songkick.com/concerts/43455005",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -1287,17 +1144,6 @@
       "artist": "Dax",
       "venue": "Vogue Theatre",
       "link": "https://www.songkick.com/concerts/43225512",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "November 10, 2026",
-      "artist": "Bad Waitress",
-      "venue": "The Cobalt",
-      "link": "https://www.songkick.com/concerts/43444361",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -1371,6 +1217,17 @@
       "score_breakdown": []
     },
     {
+      "date": "November 12, 2026",
+      "artist": "Autumnal \u2022 Bloom Effect",
+      "venue": "Green Auto",
+      "link": "https://www.songkick.com/concerts/43449396",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
       "date": "November 13, 2026",
       "artist": "Margaret Glaspy \u2022 Anna Tivel",
       "venue": "Biltmore Cabaret",
@@ -1383,9 +1240,174 @@
     },
     {
       "date": "November 13, 2026",
+      "artist": "Michael Bernard Fitzgerald",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43417351",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 13, 2026",
       "artist": "truck violence",
       "venue": "The Cobalt",
       "link": "https://www.songkick.com/concerts/43280061",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 14, 2026",
+      "artist": "Arch Enemy, The Black Dahlia Murder, \u2022 Septicflesh",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43227768",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 14, 2026",
+      "artist": "Alex Cameron",
+      "venue": "The Cobalt",
+      "link": "https://www.songkick.com/concerts/43226013",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 14, 2026",
+      "artist": "Polyrhythmics",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43320295",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 15, 2026",
+      "artist": "Armored Saint",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43242974",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 15, 2026",
+      "artist": "Foghorn",
+      "venue": "The Cobalt",
+      "link": "https://www.songkick.com/concerts/43388943",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 16, 2026",
+      "artist": "Rhye",
+      "venue": "Vogue Theatre",
+      "link": "https://www.songkick.com/concerts/43276805",
+      "source": "Songkick",
+      "interest_score": 44,
+      "matched_artists": [
+        "Rhye"
+      ],
+      "interest_reason": "Related to your Spotify history via Elder Island",
+      "score_breakdown": [
+        {
+          "type": "related_artist",
+          "points": 43.7,
+          "artist": "Rhye",
+          "seed_artist": "Elder Island",
+          "rank": 8,
+          "detail": "Rhye is similar to Elder Island (rank 8 on cached similar-artists list)"
+        }
+      ]
+    },
+    {
+      "date": "November 17, 2026",
+      "artist": "whitmer thomas",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43371700",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 17, 2026",
+      "artist": "Denise Julia",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43453840",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 18, 2026",
+      "artist": "Turnover \u2022 Trauma Ray",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43289477",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 18, 2026",
+      "artist": "Graham Barham",
+      "venue": "Biltmore Cabaret",
+      "link": "https://www.songkick.com/concerts/43280053",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 20, 2026",
+      "artist": "Rodrigo y Gabriela",
+      "venue": "Vogue Theatre",
+      "link": "https://www.songkick.com/concerts/43272773",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 20, 2026",
+      "artist": "The OBGMs",
+      "venue": "The Cobalt",
+      "link": "https://www.songkick.com/concerts/43364320",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "November 20, 2026",
+      "artist": "Art d'Ecco",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43419930",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
