@@ -1,30 +1,8 @@
 {
-  "generated": "2026-12-25T16:02:47.113594Z",
-  "count": 54,
+  "generated": "2027-01-01T16:02:42.842884Z",
+  "count": 53,
   "spotify_profile_loaded": true,
   "events": [
-    {
-      "date": "December 26, 2026",
-      "artist": "Felix Cartal",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43447123",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "December 31, 2026",
-      "artist": "SkiiTour Brackendale",
-      "venue": "Brackendale Art Gallery",
-      "link": "https://www.songkick.com/concerts/43507832",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
     {
       "date": "January 01, 2027",
       "artist": "Thievery Corporation \u2022 Fort Knox Five",
@@ -88,7 +66,7 @@
       "score_breakdown": []
     },
     {
-      "date": "January 15, 2027",
+      "date": "January 17, 2027",
       "artist": "Ana Popovic",
       "venue": "Rickshaw Theatre",
       "link": "https://www.songkick.com/concerts/43421798",
@@ -198,7 +176,51 @@
       "score_breakdown": []
     },
     {
-      "date": "January 15, 2027",
+      "date": "January 16, 2027",
+      "artist": "3 Inches of Blood \u2022 Unleash The Archers",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43414500",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "January 16, 2027",
+      "artist": "Steelin' in the Years",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43492050",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "January 17, 2027",
+      "artist": "Interpol",
+      "venue": "Orpheum Theatre",
+      "link": "https://www.songkick.com/concerts/43578040",
+      "source": "Songkick",
+      "interest_score": 38,
+      "matched_artists": [
+        "Interpol"
+      ],
+      "interest_reason": "Related to your Spotify history via The Strokes",
+      "score_breakdown": [
+        {
+          "type": "related_artist",
+          "points": 37.83,
+          "artist": "Interpol",
+          "seed_artist": "The Strokes",
+          "rank": 12,
+          "detail": "Interpol is similar to The Strokes (rank 12 on cached similar-artists list)"
+        }
+      ]
+    },
+    {
+      "date": "January 17, 2027",
       "artist": "Mayday Parade \u2022 Taylor Acorn",
       "venue": "Commodore Ballroom",
       "link": "https://www.songkick.com/concerts/43578006",
@@ -209,51 +231,7 @@
       "score_breakdown": []
     },
     {
-      "date": "January 15, 2027",
-      "artist": "Enter Shikari",
-      "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43563821",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "January 15, 2027",
-      "artist": "Apocalyptica",
-      "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43554882",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "January 15, 2027",
-      "artist": "The Hellp",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43563823",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "January 15, 2027",
-      "artist": "Honestav \u2022 DIZZYISDEAD",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43566301",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "January 15, 2027",
+      "date": "January 17, 2027",
       "artist": "Unto Others",
       "venue": "Rickshaw Theatre",
       "link": "https://www.songkick.com/concerts/43586151",
@@ -264,10 +242,10 @@
       "score_breakdown": []
     },
     {
-      "date": "January 19, 2027",
-      "artist": "KARD",
-      "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43558106",
+      "date": "February 12, 2027",
+      "artist": "Sawyer Hill",
+      "venue": "Biltmore Cabaret",
+      "link": "https://www.songkick.com/concerts/43569078",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -275,18 +253,7 @@
       "score_breakdown": []
     },
     {
-      "date": "January 29, 2027",
-      "artist": "Death Valley Girls",
-      "venue": "Lanalou's",
-      "link": "https://www.songkick.com/concerts/43567477",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "January 15, 2027",
+      "date": "January 17, 2027",
       "artist": "Orca",
       "venue": "Fox Cabaret",
       "link": "https://www.songkick.com/concerts/43584106",
@@ -308,54 +275,10 @@
       "score_breakdown": []
     },
     {
-      "date": "January 15, 2027",
-      "artist": "Natanya",
-      "venue": "Biltmore Cabaret",
-      "link": "https://www.songkick.com/concerts/43558344",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "January 23, 2027",
-      "artist": "Nonbinary Girlfriend",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43573292",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "January 15, 2027",
-      "artist": "Joshua Slone",
+      "date": "January 19, 2027",
+      "artist": "KARD",
       "venue": "Vogue Theatre",
-      "link": "https://www.songkick.com/concerts/43568476",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "January 16, 2027",
-      "artist": "3 Inches of Blood \u2022 Unleash The Archers",
-      "venue": "Commodore Ballroom",
-      "link": "https://www.songkick.com/concerts/43414500",
-      "source": "Songkick",
-      "interest_score": 0,
-      "matched_artists": [],
-      "interest_reason": "",
-      "score_breakdown": []
-    },
-    {
-      "date": "January 16, 2027",
-      "artist": "Steelin' in the Years",
-      "venue": "Rickshaw Theatre",
-      "link": "https://www.songkick.com/concerts/43492050",
+      "link": "https://www.songkick.com/concerts/43558106",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -433,6 +356,17 @@
       "artist": "Tara Clerkin Trio",
       "venue": "Fox Cabaret",
       "link": "https://www.songkick.com/concerts/43443604",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "January 23, 2027",
+      "artist": "Nonbinary Girlfriend",
+      "venue": "Rickshaw Theatre",
+      "link": "https://www.songkick.com/concerts/43573292",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
@@ -528,6 +462,17 @@
       "score_breakdown": []
     },
     {
+      "date": "January 29, 2027",
+      "artist": "Death Valley Girls",
+      "venue": "Lanalou's",
+      "link": "https://www.songkick.com/concerts/43567477",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
       "date": "January 30, 2027",
       "artist": "Frazey Ford",
       "venue": "Vogue Theatre",
@@ -609,6 +554,61 @@
       "artist": "Winona Fighter",
       "venue": "Biltmore Cabaret",
       "link": "https://www.songkick.com/concerts/43456309",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "February 06, 2027",
+      "artist": "Jesse Roper",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43414467",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "February 09, 2027",
+      "artist": "Michael Shannon",
+      "venue": "Commodore Ballroom",
+      "link": "https://www.songkick.com/concerts/43440994",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "February 10, 2027",
+      "artist": "Romare",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43426439",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "February 10, 2027",
+      "artist": "L.A.B (NZ)",
+      "venue": "Biltmore Cabaret",
+      "link": "https://www.songkick.com/concerts/43440891",
+      "source": "Songkick",
+      "interest_score": 0,
+      "matched_artists": [],
+      "interest_reason": "",
+      "score_breakdown": []
+    },
+    {
+      "date": "February 12, 2027",
+      "artist": "Carcosa",
+      "venue": "Fox Cabaret",
+      "link": "https://www.songkick.com/concerts/43573013",
       "source": "Songkick",
       "interest_score": 0,
       "matched_artists": [],
